@@ -1,0 +1,73 @@
+{
+    "_version": "1.12.0",
+    "sap.app": {
+        "id": "UI5Project2",
+        "type": "application",
+        "title": "Northwind Product Search",
+        "applicationVersion": {
+            "version": "1.0.0"
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "sap-icon://product"
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "rootView": {
+            "viewName": "UI5Project2.views.app",
+            "type": "XML",
+            "async": true
+        },
+        "dependencies": {
+            "minUI5Version": "1.120.0",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.layout": {}
+            }
+        },
+    
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "viewType": "XML",
+                "async": true,
+                "viewPath": "UI5Project2.views",
+                "controlAggregation": "pages",
+                "controlId": "app",
+                "bypassed": {
+                    "target": "notFound"
+                }
+            },
+            "routes": [
+                {
+                    "name": "main",
+                    "pattern": "",
+                    "target": "main"
+                },
+                {
+                    "name": "detail",
+                    "pattern": "detail/{productId}",
+                    "target": "detail"
+                }
+            ],
+            "targets": {
+                "main": {
+                    "viewName": "main",
+                    "viewLevel": 1
+                },
+                "detail": {
+                    "viewName": "detail",
+                    "viewLevel": 2
+                }
+               
+            }
+        }
+    }
+}

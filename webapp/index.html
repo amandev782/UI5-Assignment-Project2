@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Northwind Product Search</title>
+    <script
+      id="sap-ui-bootstrap"
+      src="https://sdk.openui5.org/resources/sap-ui-core.js"
+      data-sap-ui-theme="sap_horizon"
+      data-sap-ui-libs="sap.m, sap.ui.layout"
+      data-sap-ui-resourceroots='{
+        "UI5Project2": "./"
+       }'
+      data-sap-ui-oninit="module:UI5Project2/Component"
+      data-sap-ui-async="true"
+    ></script>
+    
+    <!-- for Loading manifest and start app -->
+    <script id="sap-ui-config" type="application/json">
+      {
+        "sap-ui": {
+          "xx-componentPreload": "off"
+        }
+      }
+    </script>
+    <script>
+      sap.ui.getCore().attachInit(function () {
+        "use strict";
+        sap.ui.require(
+          ["sap/ui/core/ComponentContainer"],
+          function (ComponentContainer) {
+            new ComponentContainer({
+              name: "UI5Project2",
+              settings: {
+                id: "UI5Project2",
+              },
+              async: true,
+            }).placeAt("content");
+          }
+        );
+      });
+    </script>
+  </head>
+  <body class="sapUiBody" id="content"></body>
+</html>

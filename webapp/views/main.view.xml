@@ -1,0 +1,37 @@
+<mvc:View
+    controllerName="UI5Project2.controllers.main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="masterPage" title="Northwind Product Search">
+        <content>
+            <SearchField
+                placeholder="Search product..."
+                liveChange="onSearch"/>
+            <Table
+                id="productTable"
+                inset="false"
+                items="{products>/products}">
+                <columns>
+                    <Column>
+                        <Text text="ID"/>
+                    </Column>
+                    <Column>
+                        <Text text="Product"/>
+                    </Column>
+                    <Column>
+                        <Text text="Price"/>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem type="Navigation"   press=".onItemPress">
+                        <cells>
+                            <Text text="{products>ProductID}"/>
+                            <Text text="{products>ProductName}"/>
+                            <Text text="{products>UnitPrice}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

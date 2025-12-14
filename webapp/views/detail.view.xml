@@ -1,0 +1,49 @@
+<mvc:View
+    controllerName="UI5Project2.controllers.detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form">
+
+    <Page
+        id="detailPage"
+        title="Product Details"
+        showNavButton="true"
+        navButtonPress="onNavBack">
+
+        <content>
+            <form:SimpleForm editable="false" layout="ResponsiveGridLayout">
+
+                <Label text="ID"/>
+                <Text text="{ProductID}"/>
+
+                <Label text="Name"/>
+                <Text text="{ProductName}"/>
+
+                <Label text="Supplier ID"/>
+                <Text text="{SupplierID}"/>
+
+                <Label text="Category ID"/>
+                <Text text="{CategoryID}"/>
+
+                <Label text="Quantity per Unit"/>
+                <Text text="{QuantityPerUnit}"/>
+
+                <Label text="Unit Price"/>
+                <Text text="{UnitPrice}"/>
+
+                <Label text="Units in Stock"/>
+                <Text text="{UnitsInStock}"/>
+
+                <Label text="Units on Order"/>
+                <Text text="{UnitsOnOrder}"/>
+
+                <Label text="Reorder Level"/>
+                <Text text="{ReorderLevel}"/>
+
+                <Label text="Discontinued"/>
+                <Text text="{Discontinued}"/>
+
+            </form:SimpleForm>
+        </content>
+    </Page>
+</mvc:View>
